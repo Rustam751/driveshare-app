@@ -1,6 +1,6 @@
 # DriveShare: HCI course project website
 
-DriveShare was a four-person team project for a Human-Computer Interaction course (Fall 2025). The team explored a peer-to-peer driveway parking idea: homeowners rent out unused driveway space, and drivers reserve it.
+DriveShare is a peer-to-peer driveway parking concept from a Human-Computer Interaction course (Fall 2025): homeowners rent out unused driveway space, and drivers reserve it.
 
 This repository is the project website. It presents the concept, the user research and the course deliverables. It is not a working parking app: there is no booking, payment or account system behind it.
 
@@ -8,17 +8,15 @@ Project site: https://driveshare.mukhtarov.dev/
 
 ## My role
 
-I was the team's front-end developer. I built this website with Next.js, React, TypeScript and Tailwind CSS.
+I designed and built this website with Next.js, React, TypeScript and Tailwind CSS.
 
-The product concept, the user research and the prototypes were team work.
+## What the project included
 
-## What the team did
-
-- Interviewed students about parking and grouped the findings into four themes
-- Wrote four personas, an empathy map and an experience map
-- Made a paper prototype, then medium- and high-fidelity prototypes in Figma
-- Tested the medium-fidelity prototype with three think-aloud participants
-- Reviewed its own design against Nielsen's 10 usability heuristics
+- Interviews with students about parking, grouped into four themes
+- Four personas, an empathy map and an experience map
+- A paper prototype, then medium- and high-fidelity prototypes in Figma
+- A think-aloud test of the medium-fidelity prototype with three participants
+- A review of the design against Nielsen's 10 usability heuristics
 
 ## What is on the site
 
