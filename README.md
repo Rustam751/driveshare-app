@@ -26,6 +26,12 @@ I designed and built this website with Next.js, React, TypeScript and Tailwind C
 - `/deliverables`: six course documents, the FigJam board and two videos
 - `/team`: the team, with links to course blogs
 
+## Coded prototype
+
+`mobile-prototype/` holds a small React Native (Expo) prototype I wrote in November 2025. It lets you click through the driver screens (search, results, details, confirmation) and the homeowner screens (listings, add or edit a listing) with three made-up listings.
+
+It has no backend: nothing is saved, the search returns every listing, and there is no map, payment or account. It is not part of the deployed site. Details and how to run it: [mobile-prototype/README.md](mobile-prototype/README.md).
+
 ## Intended features (concept, not implemented)
 
 For drivers:
